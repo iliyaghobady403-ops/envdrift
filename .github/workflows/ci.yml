@@ -25,7 +25,9 @@ jobs:
       - name: Demo app is flagged, clean fixture passes
         run: |
           if envdrift examples/demo-app --no-color; then echo "expected drift"; exit 1; fi
-          envdrift tests/fixtures/clean --no-color
+          # copy outside the git tree: committed env files are (correctly) flagged by ED018
+          cp -r tests/fixtures/clean "$RUNNER_TEMP/clean"
+          envdrift "$RUNNER_TEMP/clean" --no-color
       - name: Every output format renders
         run: |
           for f in json markdown sarif; do envdrift examples/demo-app -f $f -o out.$f --fail-on never; done
