@@ -17,6 +17,9 @@
 
 <p align="center"><img src="assets/demo.svg" alt="envdrift scanning a demo app" width="100%"></p>
 
+
+Created by [@qyyur](https://t.me/qyyur).
+
 ## Why
 
 Most deploy-day outages aren't code bugs — they're config drift:
@@ -156,3 +159,7 @@ PRs welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Every rule ships with a 
 MIT © Abzarino Security — part of the [Abzarino Security Labs](https://github.com/iliyaghobady403-ops) toolset.
 
 ⭐ If envdrift saved you a broken deploy, a star helps other developers find it.
+
+## Creator
+
+Created by [@qyyur](https://t.me/qyyur) · Telegram: https://t.me/qyyur
