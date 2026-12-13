@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1156" height="1404" viewBox="0 0 1156 1404" role="img" aria-label="envdrift — examples/demo-app">
+<defs><linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2230"/><stop offset="1" stop-color="#161b26"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="1155" height="1403" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M12.5 0.5h1131a12 12 0 0 1 12 12v22.5h-1155v-22.5a12 12 0 0 1 12-12z" fill="url(#bar)"/>
+<circle cx="22" cy="18" r="6" fill="#ff5f57"/><circle cx="42" cy="18" r="6" fill="#febc2e"/><circle cx="62" cy="18" r="6" fill="#28c840"/>
+<text x="578" y="22" fill="#8b949e" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle">envdrift — examples/demo-app</text>
+<g font-family="JetBrains Mono,SFMono-Regular,Menlo,Consolas,Liberation Mono,monospace" font-size="13.6">
+<text x="22.0" y="65" fill="#5ff0a8" font-weight="700" xml:space="preserve">$</text>
+<text x="38.8" y="65" fill="#c9d1d9" font-weight="700" xml:space="preserve">envdrift examples/demo-app</text>
+<text x="22.0" y="103" fill="#c9d1d9" font-weight="700" xml:space="preserve">envdrift 1.0.0</text>
+<text x="156.4" y="103" fill="#7f8aa8" xml:space="preserve">·  6 files  ·  2 env files  ·  11 vars read by code  ·  4 compose vars</text>
+<text x="38.8" y="141" fill="#c9d1d9" font-weight="700" xml:space="preserve">Drift matrix</text>
+<text x="164.8" y="141" fill="#7f8aa8" xml:space="preserve">● set   ○ empty   ✗ missing</text>
+<text x="366.4" y="160" fill="#5ee7ff" xml:space="preserve">.env.example  </text>
+<text x="484.0" y="160" fill="#5ee7ff" xml:space="preserve">.env.production  </text>
+<text x="38.8" y="179" fill="#c9d1d9" xml:space="preserve">APP_URL                                </text>
+<text x="366.4" y="179" fill="#3ddc97" xml:space="preserve">●</text>
+<text x="484.0" y="179" fill="#3ddc97" xml:space="preserve">●</text>
+<text x="38.8" y="198" fill="#c9d1d9" xml:space="preserve">PORT                                   </text>
+<text x="366.4" y="198" fill="#3ddc97" xml:space="preserve">●</text>
+<text x="484.0" y="198" fill="#3ddc97" xml:space="preserve">●</text>
+<text x="38.8" y="217" fill="#c9d1d9" xml:space="preserve">DATABASE_URL                           </text>
+<text x="366.4" y="217" fill="#3ddc97" xml:space="preserve">●</text>
+<text x="484.0" y="217" fill="#3ddc97" xml:space="preserve">●</text>
+<text x="38.8" y="236" fill="#c9d1d9" xml:space="preserve">REDIS_URL                              </text>
+<text x="366.4" y="236" fill="#3ddc97" xml:space="preserve">●</text>
+<text x="484.0" y="236" fill="#3ddc97" xml:space="preserve">●</text>
+<text x="38.8" y="255" fill="#c9d1d9" xml:space="preserve">FEATURE_NEW_CHECKOUT                   </text>
+<text x="366.4" y="255" fill="#3ddc97" xml:space="preserve">●</text>
+<text x="484.0" y="255" fill="#3ddc97" xml:space="preserve">●</text>
+<text x="38.8" y="274" fill="#c9d1d9" xml:space="preserve">STRIPE_SECRET_KEY                      </text>
+<text x="366.4" y="274" fill="#ffcb6b" xml:space="preserve">○</text>
+<text x="484.0" y="274" fill="#3ddc97" xml:space="preserve">●</text>
+<text x="38.8" y="293" fill="#c9d1d9" xml:space="preserve">SENDGRID_API_KEY                       </text>
+<text x="366.4" y="293" fill="#3ddc97" xml:space="preserve">●</text>
+<text x="484.0" y="293" fill="#ff6b81" xml:space="preserve">✗</text>
+<text x="38.8" y="312" fill="#c9d1d9" xml:space="preserve">NEXT_PUBLIC_SUPABASE_SERVICE_ROLE_KEY  </text>
+<text x="366.4" y="312" fill="#ffcb6b" xml:space="preserve">○</text>
+<text x="484.0" y="312" fill="#3ddc97" xml:space="preserve">●</text>
+<text x="38.8" y="331" fill="#c9d1d9" xml:space="preserve">LEGACY_ANALYTICS_ID                    </text>
+<text x="366.4" y="331" fill="#3ddc97" xml:space="preserve">●</text>
+<text x="484.0" y="331" fill="#3ddc97" xml:space="preserve">●</text>
+<text x="38.8" y="350" fill="#c9d1d9" xml:space="preserve">DEBUG                                  </text>
+<text x="366.4" y="350" fill="#ff6b81" xml:space="preserve">✗</text>
+<text x="484.0" y="350" fill="#3ddc97" xml:space="preserve">●</text>
+<rect x="38.8" y="374.5" width="58.8" height="18" rx="3" fill="#e5374f"/>
+<text x="47.2" y="388" fill="#ffffff" xml:space="preserve">ERROR </text>
+<text x="106.0" y="388" fill="#c9d1d9" font-weight="700" xml:space="preserve">ED001</text>
+<text x="156.4" y="388" fill="#7f8aa8" xml:space="preserve">undocumented-required</text>
+<text x="106.0" y="407" fill="#c9d1d9" xml:space="preserve">STRIPE_WEBHOOK_SECRET is read by code with no default but is missing from .env.example</text>
+<text x="106.0" y="426" fill="#7f8aa8" xml:space="preserve">src/server.js:6</text>
+<text x="248.8" y="426" fill="#5ee7ff" xml:space="preserve">→ add &#x27;STRIPE_WEBHOOK_SECRET=&#x27; to .env.example</text>
+<rect x="38.8" y="431.5" width="58.8" height="18" rx="3" fill="#e5374f"/>
+<text x="47.2" y="445" fill="#ffffff" xml:space="preserve">ERROR </text>
+<text x="106.0" y="445" fill="#c9d1d9" font-weight="700" xml:space="preserve">ED001</text>
+<text x="156.4" y="445" fill="#7f8aa8" xml:space="preserve">undocumented-required</text>
+<text x="106.0" y="464" fill="#c9d1d9" xml:space="preserve">OPENAI_API_KEY is read by code with no default but is missing from .env.example</text>
+<text x="106.0" y="483" fill="#7f8aa8" xml:space="preserve">worker/tasks.py:3</text>
+<text x="265.6" y="483" fill="#5ee7ff" xml:space="preserve">→ add &#x27;OPENAI_API_KEY=&#x27; to .env.example</text>
+<rect x="38.8" y="488.5" width="58.8" height="18" rx="3" fill="#e5374f"/>
+<text x="47.2" y="502" fill="#ffffff" xml:space="preserve">ERROR </text>
+<text x="106.0" y="502" fill="#c9d1d9" font-weight="700" xml:space="preserve">ED004</text>
+<text x="156.4" y="502" fill="#7f8aa8" xml:space="preserve">missing-in-env</text>
+<text x="106.0" y="521" fill="#c9d1d9" xml:space="preserve">SENDGRID_API_KEY is documented but missing from .env.production — code requires it</text>
+<text x="106.0" y="540" fill="#7f8aa8" xml:space="preserve">.env.production</text>
+<text x="248.8" y="540" fill="#5ee7ff" xml:space="preserve">→ add SENDGRID_API_KEY= to .env.production</text>
+<rect x="38.8" y="545.5" width="58.8" height="18" rx="3" fill="#e5374f"/>
+<text x="47.2" y="559" fill="#ffffff" xml:space="preserve">ERROR </text>
+<text x="106.0" y="559" fill="#c9d1d9" font-weight="700" xml:space="preserve">ED006</text>
+<text x="156.4" y="559" fill="#7f8aa8" xml:space="preserve">placeholder-value</text>
+<text x="106.0" y="578" fill="#c9d1d9" xml:space="preserve">NEXT_PUBLIC_SUPABASE_SERVICE_ROLE_KEY in .env.production is still a placeholder (&#x27;changeme&#x27;)</text>
+<text x="106.0" y="597" fill="#7f8aa8" xml:space="preserve">.env.production:8</text>
+<text x="265.6" y="597" fill="#5ee7ff" xml:space="preserve">→ set the real production value</text>
+<rect x="38.8" y="602.5" width="58.8" height="18" rx="3" fill="#e5374f"/>
+<text x="47.2" y="616" fill="#ffffff" xml:space="preserve">ERROR </text>
+<text x="106.0" y="616" fill="#c9d1d9" font-weight="700" xml:space="preserve">ED008</text>
+<text x="156.4" y="616" fill="#7f8aa8" xml:space="preserve">secret-in-example</text>
+<text x="106.0" y="635" fill="#c9d1d9" xml:space="preserve">SENDGRID_API_KEY in .env.example looks like a real SendGrid key (SG.a…****)</text>
+<text x="106.0" y="654" fill="#7f8aa8" xml:space="preserve">.env.example:10</text>
+<text x="248.8" y="654" fill="#5ee7ff" xml:space="preserve">→ replace with an empty value or placeholder and rotate the secret</text>
+<rect x="38.8" y="659.5" width="58.8" height="18" rx="3" fill="#e5374f"/>
+<text x="47.2" y="673" fill="#ffffff" xml:space="preserve">ERROR </text>
+<text x="106.0" y="673" fill="#c9d1d9" font-weight="700" xml:space="preserve">ED009</text>
+<text x="156.4" y="673" fill="#7f8aa8" xml:space="preserve">compose-unset</text>
+<text x="106.0" y="692" fill="#c9d1d9" xml:space="preserve">docker-compose.yml interpolates ${POSTGRES_PASSWORD} but it is defined nowhere — compose will use an empty string</text>
+<text x="106.0" y="711" fill="#7f8aa8" xml:space="preserve">docker-compose.yml:17</text>
+<text x="299.2" y="711" fill="#5ee7ff" xml:space="preserve">→ add POSTGRES_PASSWORD to .env.example/.env or use ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD is requi</text>
+<rect x="38.8" y="716.5" width="58.8" height="18" rx="3" fill="#e5374f"/>
+<text x="47.2" y="730" fill="#ffffff" xml:space="preserve">ERROR </text>
+<text x="106.0" y="730" fill="#c9d1d9" font-weight="700" xml:space="preserve">ED010</text>
+<text x="156.4" y="730" fill="#7f8aa8" xml:space="preserve">test-credential-in-prod</text>
+<text x="106.0" y="749" fill="#c9d1d9" xml:space="preserve">STRIPE_SECRET_KEY in .env.production is a test-mode credential (sk_t…****)</text>
+<text x="106.0" y="768" fill="#7f8aa8" xml:space="preserve">.env.production:7</text>
+<text x="265.6" y="768" fill="#5ee7ff" xml:space="preserve">→ use the live key in production</text>
+<rect x="38.8" y="773.5" width="58.8" height="18" rx="3" fill="#e5374f"/>
+<text x="47.2" y="787" fill="#ffffff" xml:space="preserve">ERROR </text>
+<text x="106.0" y="787" fill="#c9d1d9" font-weight="700" xml:space="preserve">ED014</text>
+<text x="156.4" y="787" fill="#7f8aa8" xml:space="preserve">client-exposed-secret</text>
+<text x="106.0" y="806" fill="#c9d1d9" xml:space="preserve">NEXT_PUBLIC_SUPABASE_SERVICE_ROLE_KEY uses the public &#x27;NEXT_PUBLIC_&#x27; prefix — bundlers inline it into client JavaScript</text>
+<text x="106.0" y="825" fill="#7f8aa8" xml:space="preserve">src/server.js:10</text>
+<text x="257.2" y="825" fill="#5ee7ff" xml:space="preserve">→ rename without &#x27;NEXT_PUBLIC_&#x27; and read it only on the server</text>
+<rect x="38.8" y="830.5" width="58.8" height="18" rx="3" fill="#e5374f"/>
+<text x="47.2" y="844" fill="#ffffff" xml:space="preserve">ERROR </text>
+<text x="106.0" y="844" fill="#c9d1d9" font-weight="700" xml:space="preserve">ED017</text>
+<text x="156.4" y="844" fill="#7f8aa8" xml:space="preserve">missing-env-file</text>
+<text x="106.0" y="863" fill="#c9d1d9" xml:space="preserve">docker-compose.yml loads env_file &#x27;.env.worker&#x27; which does not exist — &#x27;docker compose up&#x27; will fail</text>
+<text x="106.0" y="882" fill="#7f8aa8" xml:space="preserve">docker-compose.yml:13</text>
+<text x="299.2" y="882" fill="#5ee7ff" xml:space="preserve">→ create .env.worker or mark it &#x27;required: false&#x27;</text>
+<rect x="38.8" y="887.5" width="58.8" height="18" rx="3" fill="#c99a1a"/>
+<text x="47.2" y="901" fill="#4b5263" xml:space="preserve">WARN  </text>
+<text x="106.0" y="901" fill="#c9d1d9" font-weight="700" xml:space="preserve">ED003</text>
+<text x="156.4" y="901" fill="#7f8aa8" xml:space="preserve">unused-documented</text>
+<text x="106.0" y="920" fill="#c9d1d9" xml:space="preserve">LEGACY_ANALYTICS_ID is documented in .env.example but nothing reads it</text>
+<text x="106.0" y="939" fill="#7f8aa8" xml:space="preserve">.env.example:14</text>
+<text x="248.8" y="939" fill="#5ee7ff" xml:space="preserve">→ delete it, or reference it — dead config confuses operators</text>
+<rect x="38.8" y="944.5" width="58.8" height="18" rx="3" fill="#c99a1a"/>
+<text x="47.2" y="958" fill="#4b5263" xml:space="preserve">WARN  </text>
+<text x="106.0" y="958" fill="#c9d1d9" font-weight="700" xml:space="preserve">ED007</text>
+<text x="156.4" y="958" fill="#7f8aa8" xml:space="preserve">localhost-in-prod</text>
+<text x="106.0" y="977" fill="#c9d1d9" xml:space="preserve">DATABASE_URL in .env.production points at localhost (postgres://app:****@localhost:5432/app)</text>
+<text x="106.0" y="996" fill="#7f8aa8" xml:space="preserve">.env.production:4</text>
+<text x="265.6" y="996" fill="#5ee7ff" xml:space="preserve">→ use the production hostname</text>
+<rect x="38.8" y="1001.5" width="58.8" height="18" rx="3" fill="#c99a1a"/>
+<text x="47.2" y="1015" fill="#4b5263" xml:space="preserve">WARN  </text>
+<text x="106.0" y="1015" fill="#c9d1d9" font-weight="700" xml:space="preserve">ED009</text>
+<text x="156.4" y="1015" fill="#7f8aa8" xml:space="preserve">compose-unset</text>
+<text x="106.0" y="1034" fill="#c9d1d9" xml:space="preserve">SENTRY_DSN is passed through to the container in docker-compose.yml but defined nowhere</text>
+<text x="106.0" y="1053" fill="#7f8aa8" xml:space="preserve">docker-compose.yml:7</text>
+<text x="290.8" y="1053" fill="#5ee7ff" xml:space="preserve">→ document SENTRY_DSN in .env.example or give it a value</text>
+<rect x="38.8" y="1058.5" width="58.8" height="18" rx="3" fill="#c99a1a"/>
+<text x="47.2" y="1072" fill="#4b5263" xml:space="preserve">WARN  </text>
+<text x="106.0" y="1072" fill="#c9d1d9" font-weight="700" xml:space="preserve">ED011</text>
+<text x="156.4" y="1072" fill="#7f8aa8" xml:space="preserve">type-mismatch</text>
+<text x="106.0" y="1091" fill="#c9d1d9" xml:space="preserve">REDIS_URL=&#x27;redis-cache:6379&#x27; in .env.production is not a valid url</text>
+<text x="106.0" y="1110" fill="#7f8aa8" xml:space="preserve">.env.production:5</text>
+<text x="265.6" y="1110" fill="#5ee7ff" xml:space="preserve">→ expected a url like &#x27;redis://localhost:6379&#x27;</text>
+<rect x="38.8" y="1115.5" width="58.8" height="18" rx="3" fill="#c99a1a"/>
+<text x="47.2" y="1129" fill="#4b5263" xml:space="preserve">WARN  </text>
+<text x="106.0" y="1129" fill="#c9d1d9" font-weight="700" xml:space="preserve">ED011</text>
+<text x="156.4" y="1129" fill="#7f8aa8" xml:space="preserve">type-mismatch</text>
+<text x="106.0" y="1148" fill="#c9d1d9" xml:space="preserve">FEATURE_NEW_CHECKOUT=&#x27;yes please&#x27; in .env.production is not a valid bool</text>
+<text x="106.0" y="1167" fill="#7f8aa8" xml:space="preserve">.env.production:6</text>
+<text x="265.6" y="1167" fill="#5ee7ff" xml:space="preserve">→ expected a bool like &#x27;false&#x27;</text>
+<rect x="38.8" y="1172.5" width="58.8" height="18" rx="3" fill="#c99a1a"/>
+<text x="47.2" y="1186" fill="#4b5263" xml:space="preserve">WARN  </text>
+<text x="106.0" y="1186" fill="#c9d1d9" font-weight="700" xml:space="preserve">ED012</text>
+<text x="156.4" y="1186" fill="#7f8aa8" xml:space="preserve">duplicate-key</text>
+<text x="106.0" y="1205" fill="#c9d1d9" xml:space="preserve">PORT is defined twice in .env.production (line 2 and 3); the last value wins</text>
+<text x="106.0" y="1224" fill="#7f8aa8" xml:space="preserve">.env.production:3</text>
+<text x="265.6" y="1224" fill="#5ee7ff" xml:space="preserve">→ keep one definition</text>
+<rect x="38.8" y="1229.5" width="58.8" height="18" rx="3" fill="#c99a1a"/>
+<text x="47.2" y="1243" fill="#4b5263" xml:space="preserve">WARN  </text>
+<text x="106.0" y="1243" fill="#c9d1d9" font-weight="700" xml:space="preserve">ED015</text>
+<text x="156.4" y="1243" fill="#7f8aa8" xml:space="preserve">debug-in-prod</text>
+<text x="106.0" y="1262" fill="#c9d1d9" xml:space="preserve">DEBUG=true in production-like .env.production</text>
+<text x="106.0" y="1281" fill="#7f8aa8" xml:space="preserve">.env.production:10</text>
+<text x="274.0" y="1281" fill="#5ee7ff" xml:space="preserve">→ disable debug in production</text>
+<rect x="38.8" y="1286.5" width="58.8" height="18" rx="3" fill="#2f62c9"/>
+<text x="47.2" y="1300" fill="#ffffff" xml:space="preserve">NOTE  </text>
+<text x="106.0" y="1300" fill="#c9d1d9" font-weight="700" xml:space="preserve">ED002</text>
+<text x="156.4" y="1300" fill="#7f8aa8" xml:space="preserve">undocumented-optional</text>
+<text x="106.0" y="1319" fill="#c9d1d9" xml:space="preserve">LOG_LEVEL has a default in code (default &#x27;info&#x27;) but is not documented in .env.example</text>
+<text x="106.0" y="1338" fill="#7f8aa8" xml:space="preserve">worker/tasks.py:4</text>
+<text x="265.6" y="1338" fill="#5ee7ff" xml:space="preserve">→ document it in .env.example so operators know it exists</text>
+<text x="38.8" y="1376" fill="#c9d1d9" font-weight="700" xml:space="preserve">Summary: </text>
+<text x="114.4" y="1376" fill="#ff6b81" xml:space="preserve">9 errors</text>
+<text x="190.0" y="1376" fill="#7f8aa8" xml:space="preserve">· </text>
+<text x="206.8" y="1376" fill="#ffcb6b" xml:space="preserve">7 warnings</text>
+<text x="299.2" y="1376" fill="#7f8aa8" xml:space="preserve">· </text>
+<text x="316.0" y="1376" fill="#6aa9ff" xml:space="preserve">1 note</text>
+</g>
+</svg>
